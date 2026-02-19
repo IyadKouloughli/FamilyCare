@@ -57,6 +57,3 @@ This agent is built with strict privacy rules. The `GuardAgent` will **block any
 - **Voice Message Support**: Adding Speech-to-Text (STT) and Text-to-Speech (TTS) capabilities to handle WhatsApp audio messages.
 - **Calendar Synchronization**: Connecting with Google Calendar or iCloud to allow the agent to verify availability before escalating scheduling requests.
 - **Mobile Dashboard**: A lightweight web interface to monitor agent activity and update contact rules remotely.
-
-## License
-MIT License.
