@@ -26,13 +26,13 @@ The project follows a **Multi-Agent Orchestration** pattern:
 
 ### 1. Installation
 ```bash
-git clone https://github.com/your-username/whatsapp-agent.git
-cd whatsapp-agent
+git clone https://github.com/IyadKouloughli/FamilyCare
+cd FamilyCare
 pip install -r requirements.txt
 ```
 
 ### 2. Configuration
-Create a `.env` file (see `.env.example`) and add your keys:
+Create a `.env` file and add your keys:
 - **OpenRouter API Key** (for LLM access)
 - **WhatsApp Cloud API Credentials** (Token, Phone ID, Business Account ID)
 
