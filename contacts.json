@@ -1,0 +1,34 @@
+[
+    {
+        "name": "Mother",
+        "relation": "Mother",
+        "phone": "",
+        "tone": "Warm",
+        "style": "Reassuring",
+        "description": "Always worried, needs lots of hearts and reassurance."
+    },
+    {
+        "name": "Father",
+        "relation": "Father",
+        "phone": "",
+        "tone": "Respectful",
+        "style": "Short",
+        "description": "Busy, appreciates direct but polite answers."
+    },
+    {
+        "name": "Sister",
+        "relation": "Sister",
+        "phone": "",
+        "tone": "Sweet",
+        "style": "Supportive",
+        "description": "Very close, talks about everything, uses many emojis and stickers."
+    },
+    {
+        "name": "Brother",
+        "relation": "Brother",
+        "phone": "",
+        "tone": "Casual",
+        "style": "Funny",
+        "description": "Teases a lot, use informal language and jokes."
+    }
+]
